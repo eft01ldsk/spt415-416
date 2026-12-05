@@ -1,6 +1,7 @@
 general:
 
 ru: на бекпорте борея лично у меня звук шел по собственному лайну и проходил мимо микшера, эта длл решает эту проблему, проводя звук через микшер таркова (ваши настройки звука). звук перестанет быть  нерегулируемым и громким. 
+
 en: this dll routes the boreas backport’s audio through tarkov’s mixer so it follows your in-game sound settings.
 
 en: on my setup, the boreas backport’s audio bypassed tarkov’s mixer and was too loud. this dll routes it through the mixer so you can control its volume with your in-game sound settings.

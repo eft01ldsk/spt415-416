@@ -1,0 +1,6 @@
+ru: аналогично всем другим длл для спт 4.1.х закиньте BepInEx в папку с игрой, где лежит такой же BepInEx. длл подхватывается со следующим запуском именно клиента.
+
+uk: як і з усіма іншими длл для спт 4.1.х, закиньте BepInEx у папку з грою, де вже є така сама папка BepInEx. длл підхопиться під час наступного запуску саме клієнта.
+
+en: just like with any other dll for spt 4.1.x, drop BepInEx into the game folder that already has a BepInEx folder. the dll gets picked up the next time you launch the client, not the server.
+
